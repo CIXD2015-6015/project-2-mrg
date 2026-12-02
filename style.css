@@ -1,1 +1,30 @@
+:root {
+  color-scheme: light;
+  --paper: #f6f3ed;
+  --ink: #1b1b19;
+  --muted: #6b6a65;
+  --line: #dedbd3;
+  --orange: #f06b45;
+  --lime: #e7ff77;
+  --night: #20211f;
+  --display: "Space Grotesk", sans-serif;
+  --body: "DM Sans", sans-serif;
+  --page-width: 1160px;
+}
 
+body {
+  background-color: blue;
+}
+
+h1 {
+  color: #fff9f9;
+  font-family: Arial, sans-serif;
+  font-size: 3rem;
+  text-align: center;
+}
+
+.image-section img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
